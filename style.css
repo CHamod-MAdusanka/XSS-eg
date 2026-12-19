@@ -1,0 +1,176 @@
+/* Base reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    line-height: 1.7;
+    color: #0f172a;
+    background: linear-gradient(180deg, #f1f5f9 0%, #f8fafc 45%, #eef2f6 100%);
+}
+
+/* Full-width edge-to-edge banner (green area) */
+.banner {
+    width: 100%;
+    overflow: hidden;
+    background: #0f172a;
+}
+
+.banner a {
+    display: block;
+    width: 100%;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: clamp(240px, 38vw, 420px);
+    object-fit: cover;
+}
+
+/* Page 1: Centered title & borderless hero */
+.intro-wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px 56px;
+    text-align: center;
+}
+
+.site-title {
+    margin: 0 0 22px;
+    font-size: clamp(2rem, 4.2vw, 3.1rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+}
+
+.hero {
+    max-width: 720px;
+    margin: 0 auto;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #0f766e;
+}
+
+.subtitle {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+    color: #475569;
+}
+
+.hero h2 {
+    margin: 0 0 14px;
+    font-size: clamp(1.45rem, 2.8vw, 2.1rem);
+    line-height: 1.25;
+    color: #1e293b;
+}
+
+.lead {
+    margin: 0 auto;
+    max-width: 62ch;
+    font-size: 1.05rem;
+    color: #334155;
+}
+
+/* Page 2: Destinations section */
+.page {
+    max-width: 920px;
+    margin: 0 auto 40px;
+    padding: 36px 32px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.section-heading {
+    margin: 0 0 6px;
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    color: #0f172a;
+}
+
+#destinations h3 {
+    margin: 0 0 18px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #0f766e;
+}
+
+#destinations img {
+    display: block;
+    width: 100%;
+    max-height: 440px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0 0 22px;
+}
+
+.story {
+    margin: 0;
+    max-width: 68ch;
+    font-size: 1.02rem;
+    color: #1e293b;
+}
+
+/* DOM Lab block */
+.lab-box h3 {
+    margin: 0 0 12px;
+    font-size: 1.15rem;
+    color: #0f172a;
+}
+
+#noteForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+#noteInput {
+    flex: 1 1 240px;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.98rem;
+}
+
+#noteForm button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #0f766e;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#noteForm button:hover {
+    background: #115e59;
+}
+
+#noteOutput {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    min-height: 44px;
+    word-break: break-word;
+}
