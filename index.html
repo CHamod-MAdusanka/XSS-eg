@@ -7,57 +7,71 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="banner">
-        <a href="static/Sri_Lanka.jpg" target="_blank" rel="noopener noreferrer">
-            <img src="static/Sri_Lanka.jpg" alt="Sri Lanka landscapes and heritage">
-        </a>
-    </header>
-
-    <main>
-        <!-- Page 1: Hero / Overview -->
-        <section class="intro-wrap">
-            <h1 class="site-title">Welcome to Sri Lanka</h1>
-
-            <div class="hero">
-                <p class="eyebrow">WELCOME</p>
-                <p class="subtitle">To the Travel Guide of</p>
-                <h2>Sri Lanka Tourism &amp; Destinations</h2>
-                <p class="lead">
-                    The purpose of this website is to give travelers a clear awareness of Sri Lanka's tourist destinations, covering heritage sites, coastal towns, and hill-country routes in one simple guide.
-                </p>
-            </div>
-        </section>
-
-        <!-- Page 2: Destinations -->
-        <section id="destinations" class="page">
-            <h2 class="section-heading">Tourism Places of Sri Lanka</h2>
-            <h3>Introduction to Sri Lanka</h3>
-
-            <img src="static/Sigiriya.jpg" alt="Sigiriya rock fortress in Sri Lanka">
-
-            <p class="story">
-                Sri Lanka is a compact island destination that brings together diverse landscapes,<br>
-                ancient civilizations, and living cultural heritage within short travel distances.<br><br>
-                From misty tea estates and rushing waterfalls to golden beaches,<br>
-                wildlife reserves, and centuries-old cities,<br>
-                every shift in elevation feels like a new chapter.<br><br>
-                Whether you are planning a slow coastal escape or a packed cultural route,<br>
-                it is easy to experience a full spectrum of travel in a single trip.
-            </p>
-        </section>
-
-        <!-- DOM XSS / JS Lab Sink (safe by default; wire via script.js) -->
-        <section id="lab-note" class="page lab-box">
-            <h3>Traveler Note (DOM Lab)</h3>
-            <form id="noteForm">
-                <label for="noteInput">Quick note:</label>
-                <input id="noteInput" type="text" placeholder="Enter a tip or test payload">
-                <button type="submit">Add</button>
+    <div class="site-frame">
+        <header class="site-nav">
+            <a href="index.html" class="brand">Travel-Guide <span>Sri Lanka</span></a>
+            <form id="searchForm" class="nav-search" role="search">
+                <input id="searchInput" type="search" name="q" placeholder="Search destinations..." aria-label="Search destinations">
+                <button type="submit">Search</button>
             </form>
-            <div id="noteOutput" data-sink="note"></div>
-        </section>
-    </main>
+        </header>
 
-    <script src="script.js"></script>
+        <div class="banner">
+            <a href="static/ppp.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="static/ppp.jpg" alt="Sri Lanka Tourism Banner">
+            </a>
+        </div>
+
+        <main>
+            <section class="intro-wrap">
+                <h1 class="site-title">ආයුබෝවන්!</h1>
+                <p class="intro-text">
+                    All of you are warmly welcomed to Sri Lanka. Whether you are visiting for the first time or returning to explore more, this island is ready to share its landscapes, stories, and hospitality with you.
+                </p>
+                <div id="searchStatus" class="search-status" hidden></div>
+            </section>
+
+            <section id="destinations" class="page">
+                <h2 class="section-heading">Tourism Places of Sri Lanka</h2>
+                <h3>Sigiriya &amp; Island Overview</h3>
+
+                <img src="static/Sigiriya.jpg" alt="Sigiriya rock fortress in Sri Lanka">
+
+                <p class="story">
+                    Sri Lanka is a compact island destination that brings together diverse landscapes,
+                    ancient civilizations, and living cultural heritage within short travel distances.
+                    From misty tea estates and rushing waterfalls to golden beaches,
+                    wildlife reserves, and centuries-old cities,
+                    every shift in elevation feels like a new chapter.
+                    Whether you are planning a slow coastal escape or a packed cultural route,
+                    it is easy to experience a full spectrum of travel in a single trip.
+                </p>
+            </section>
+
+            <section id="reviews" class="page reviews-section">
+                <h2 class="section-heading">Traveler Reviews</h2>
+                <p class="section-sub">Share a quick tip or experience from your trip to Sri Lanka.</p>
+
+                <form id="reviewForm" class="review-form">
+                    <input id="reviewerName" type="text" placeholder="Your name" required>
+                    <textarea id="reviewText" rows="3" placeholder="Write your review..." required></textarea>
+                    <button type="submit">Post Review</button>
+                </form>
+
+                <div id="reviewList" class="review-list">
+                    <article class="review-card">
+                        <strong>Kasun Perera</strong>
+                        <p>Climbing Sigiriya early in the morning is totally worth it. The view from the top is unforgettable.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            &copy; 2026 Travel-Guide Sri Lanka
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
 </body>
 </html>
